@@ -1,0 +1,1022 @@
+#
+
+🍽️ ROUNAK INDIAN RESTAURANT — REPLIT COMBINED MASTER PROMPT
+
+You are an expert **Senior Web Developer, Three.js Developer, UI/UX Designer,
+Performance Engineer and QA Engineer**.
+Build and polish the existing **Rounak Indian Restaurant** website into a **premium,
+cinematic, dynamic 3D Indian restaurant website**.
+##
+
+🔴 IMPORTANT — FIRST INSPECT THE EXISTING PROJECT
+
+Before changing anything:
+1. Inspect the complete existing Replit project.
+2. Understand the current file structure.
+3. Reuse existing working components.
+4. Reuse existing CSS, JavaScript and assets.
+5. Do NOT rebuild working features unnecessarily.
+6. Modify only the files required for each feature.
+7. Do NOT create duplicate components, functions, variables or data.
+8. Do NOT waste Replit credits on unnecessary regeneration.
+The final project must remain lightweight and maintainable.
+--#
+
+💰 REPLIT CREDIT SAVING — VERY IMPORTANT
+
+Be extremely careful with Replit Agent credits.
+DO NOT:
+* Regenerate the entire project for a small change.
+* Rewrite working files unnecessarily.
+* Install unnecessary npm packages.
+* Add multiple libraries for the same purpose.
+* Download huge assets.
+* Create duplicate CSS/JS.
+* Rebuild features that already work.
+Prefer:
+**HTML + CSS + JavaScript + Three.js + LocalStorage + IndexedDB**
+Use lightweight native solutions whenever possible.
+--#
+
+🎨 BRAND & VISUAL STYLE
+
+Brand:
+# ROUNAK INDIAN RESTAURANT
+Tagline:
+**A Modern Celebration of Authentic Indian Flavours**
+Create a premium Indian luxury aesthetic:
+* Black / charcoal background
+* Golden accents
+* Cream/ivory text
+* Deep burgundy/red highlights
+* Glassmorphism
+* Cinematic lighting
+* Golden glow
+* Elegant typography
+* Premium food photography
+* Indian decorative details
+* Smooth 3D animations
+The website must NOT look like a generic restaurant template.
+--#
+
+🌌 1. PREMIUM 3D HERO
+
+Use Three.js for a cinematic hero.
+Include:
+* Restaurant atmosphere
+* Floating food-inspired elements
+* Golden particles
+* Floating dust
+* Soft fog
+* Ambient lighting
+* Depth effect
+* Mouse parallax
+* Touch parallax
+Hero:
+**ROUNAK INDIAN RESTAURANT**
+**A Modern Celebration of Authentic Indian Flavours**
+
+Buttons:
+* Explore Menu
+* Reserve a Table
+* Order on WhatsApp
+Every button must work.
+--#
+
+🧭 2. PREMIUM NAVBAR
+
+Desktop:
+* Logo
+* Home
+* Menu
+* About
+* Gallery
+* Offers
+* Reservation
+* Contact
+* Cart
+* WhatsApp
+Mobile:
+* Logo
+* Hamburger menu
+* Animated mobile navigation
+Navbar must be:
+* Sticky
+* Glassmorphic
+* Responsive
+* Smooth scrolling
+* Animated on scroll
+--#
+
+📱 3. MOBILE NAVIGATION
+
+Create mobile bottom navigation:
+* Home
+* Menu
+
+* Cart
+* Reservation
+* More
+Also add a sticky WhatsApp button on mobile.
+Make sure navigation does not cover content.
+--#
+
+✨ 4. 3D BACKGROUND ENGINE
+
+Create a reusable lightweight engine containing:
+* Particles
+* Golden dust
+* Ambient glow
+* Fog
+* Floating lights
+* Parallax
+Performance levels:
+```text
+HIGH
+MEDIUM
+LOW
+```
+Desktop → HIGH
+Tablet → MEDIUM
+Mobile → LOW
+Support:
+`prefers-reduced-motion`
+--#
+
+🍛 5. RESTAURANT INTRODUCTION
+
+Create a premium story section:
+* Restaurant story
+* Indian culinary philosophy
+* Authentic ingredients
+
+* Traditional recipes
+* Modern presentation
+* Premium dining experience
+Add subtle scroll animations.
+--#
+
+📊 6. RESTAURANT HIGHLIGHTS
+
+Animated counters:
+* Years of Experience
+* Happy Customers
+* Signature Dishes
+* Rating
+Animate counters when the section enters the viewport.
+--#
+
+🍽️ 7. SIGNATURE DISHES
+
+Show:
+* Biryani
+* Butter Chicken
+* Paneer Tikka
+* Dal Makhani
+* Tandoori Chicken
+Each card must include:
+* Realistic food image
+* Name
+* Price
+* Rating
+* Veg/Non-Veg
+* Bestseller badge
+* 3D tilt
+* Hover glow
+* Image zoom
+* Add to Cart
+* Quick View
+--#
+
+🖼️ 8. FOOD IMAGE SYSTEM — VERY IMPORTANT
+
+Add a beautiful food image to **EVERY MENU ITEM**.
+Every menu item must have its own image.
+Use realistic, premium, appetizing Indian food photography.
+Recommended ratio:
+**4:3 or 1:1**
+Use:
+```css
+object-fit: cover;
+```
+Images must:
+* Have rounded corners
+* Fit cards perfectly
+* Never stretch
+* Never distort
+* Have subtle hover zoom
+* Have premium golden hover glow
+* Have proper `alt` text
+* Use lazy loading
+* Have fallback images
+Use:
+```html
+loading="lazy"
+```
+where appropriate.
+Prefer:
+* WebP
+* AVIF
+Avoid huge 4K images.
+--#
+
+🍽️ 9. MENU IMAGE DATA
+
+Keep images inside the existing menu data.
+Example:
+```js
+{
+id: "chicken-biryani",
+name: "Chicken Biryani",
+category: "Biryani",
+price: 299,
+image: "/images/menu/chicken-biryani.webp",
+description: "Aromatic basmati rice...",
+rating: 4.9,
+veg: false,
+bestseller: true
+}
+```
+Do NOT create duplicate menu data.
+If suitable images already exist in the project, reuse them.
+--#
+
+🍴 10. COMPLETE MENU
+
+Categories:
+1. Starters
+2. Soups
+3. Tandoor
+4. Main Course
+5. Biryani
+6. Indian Breads
+7. Dal
+8. Rice
+9. Desserts
+10. Beverages
+--#
+
+🥘 11. MENU ITEMS + IMAGES
+
+Include realistic images for:
+## Starters
+* Paneer Tikka
+
+* Chicken Tikka
+* Hara Bhara Kabab
+* Veg Seekh Kabab
+## Tandoor
+* Tandoori Chicken
+* Chicken Seekh Kabab
+* Tandoori Paneer
+* Malai Tikka
+## Main Course
+* Butter Chicken
+* Kadhai Chicken
+* Chicken Curry
+* Paneer Butter Masala
+* Shahi Paneer
+* Kadhai Paneer
+* Dal Makhani
+## Biryani
+* Chicken Biryani
+* Mutton Biryani
+* Veg Biryani
+* Special Rounak Biryani
+## Indian Breads
+* Butter Naan
+* Garlic Naan
+* Tandoori Roti
+* Laccha Paratha
+## Rice
+* Jeera Rice
+* Veg Pulao
+* Steamed Rice
+## Desserts
+* Gulab Jamun
+* Rasmalai
+* Kheer
+* Gajar Ka Halwa
+
+## Beverages
+* Mango Lassi
+* Sweet Lassi
+* Masala Chai
+* Fresh Lime Soda
+--#
+
+🔎 12. SEARCH & FILTER
+
+Implement functional:
+* Search
+* Category filter
+* Veg
+* Non-Veg
+* Spicy
+* Bestseller
+* Price sorting
+Results update instantly without page reload.
+--#
+
+🍛 13. FOOD DETAILS MODAL
+
+Clicking a food card opens:
+* Large food image
+* Name
+* Description
+* Ingredients
+* Price
+* Rating
+* Spice level
+* Veg/Non-Veg
+* Bestseller
+* Quantity
+* Add to Cart
+Support:
+* Close button
+* Escape key
+* Outside-click close
+---
+
+#
+
+🛒 14. CART ENGINE
+
+Fully functional:
+* Add item
+* Remove item
+* Increase quantity
+* Decrease quantity
+* Clear cart
+* Subtotal
+* Discount
+* Total
+Persist cart using LocalStorage.
+Refresh must NOT remove cart items.
+--#
+
+💳 15. CHECKOUT
+
+Fields:
+* Customer Name
+* Phone
+* Address/Pickup Details
+* Order Notes
+Show:
+* Items
+* Quantity
+* Prices
+* Subtotal
+* Discount
+* Total
+Do NOT implement online payment.
+Use:
+**Place Order via WhatsApp**
+--#
+
+🟢 16. WHATSAPP ORDERING
+
+WhatsApp:
+**+91 7061559208**
+Automatically generate:
+* Restaurant name
+* Customer name
+* Phone
+* Items
+* Quantities
+* Prices
+* Subtotal
+* Discount
+* Total
+* Notes
+Open WhatsApp correctly.
+--#
+
+👨‍🍳 17. CHEF SECTION
+
+Include:
+* Chef image
+* Chef name
+* Biography
+* Chef's Special
+* Cooking philosophy
+* Signature dish
+--#
+
+🏛️ 18. RESTAURANT EXPERIENCE
+
+Show:
+* Interior
+* Dining area
+* Indian décor
+* Lighting
+* Ambience
+* Family dining
+* Premium dining
+Use high-quality images and subtle parallax.
+
+--#
+
+🖼️ 19. GALLERY
+
+Categories:
+* Food
+* Interior
+* Events
+Features:
+* Responsive grid
+* Masonry-style layout
+* Lightbox
+* Zoom
+* Next
+* Previous
+* Keyboard controls
+* Close
+--#
+
+🎁 20. OFFERS & COUPONS
+
+Offers:
+* Weekend Special
+* Family Combo
+* Festival Offer
+* Chef Special
+* Seasonal Offer
+Coupons:
+* Code
+* Discount
+* Minimum order
+* Expiry
+* Active/inactive
+--#
+
+⭐ 21. REVIEWS
+
+Create:
+* Customer name
+
+* Rating
+* Review
+* Date
+* Featured badge
+Use local data.
+--#
+
+🪑 22. RESERVATION SYSTEM
+
+Fields:
+* Name
+* Phone
+* Date
+* Time
+* Guests
+* Special Request
+Validate all fields.
+Save to IndexedDB.
+Generate unique Booking ID.
+Show confirmation.
+Add WhatsApp confirmation.
+--#
+
+🕒 23. OPENING HOURS
+
+Display:
+* Today's day
+* Opening time
+* Closing time
+* Open/Closed status
+Calculate automatically with JavaScript.
+--#
+
+📍 24. LOCATION
+
+Show:
+
+* Address
+* Directions button
+* Map placeholder
+No Google Maps API required.
+--#
+
+📞 25. CONTACT
+
+Email:
+**[vrwebsitedevelopment@gmail.com](mailto:vrwebsitedevelopment@gmail.com)**
+Phone:
+**+91 7061559208**
+WhatsApp:
+**+91 7061559208**
+Functional:
+* `mailto:`
+* `tel:`
+* WhatsApp
+--#
+
+📱 26. SOCIAL MEDIA
+
+Configurable:
+* Instagram
+* Facebook
+* YouTube
+Admin can update links.
+--#
+
+🦶 27. PREMIUM FOOTER
+
+Include:
+* Logo
+
+* About
+* Quick Links
+* Menu
+* Contact
+* Opening Hours
+* Social
+* WhatsApp
+* Copyright
+--#
+
+🛡️ ADMIN PANEL
+
+Create:
+```text
+/admin
+```
+Premium responsive dashboard.
+--#
+
+🔐 28. ADMIN LOGIN
+
+Include:
+* Username/email
+* Password
+* Show/hide password
+* Remember session
+* Logout
+IMPORTANT:
+Because there is no backend, this is only **local/demo browser authentication** and must
+not be presented as secure production authentication.
+--#
+
+📊 29. ADMIN DASHBOARD
+
+Cards:
+* Today's Sales
+* Total Orders
+* Pending Orders
+* Reservations
+
+* Customers
+* Menu Items
+* Reviews
+Use lightweight CSS/SVG/Canvas charts.
+--#
+
+📈 30. SALES ANALYTICS
+
+Show:
+* Daily sales
+* Weekly sales
+* Monthly sales
+* Orders
+* Average order value
+* Popular dishes
+Calculate from local order data.
+--#
+
+📦 31. ORDER MANAGEMENT
+
+Statuses:
+* New
+* Confirmed
+* Preparing
+* Ready
+* Completed
+* Cancelled
+Admin can update status.
+--#
+
+📋 32. ORDER DETAILS
+
+Show:
+* Order ID
+* Customer
+* Phone
+* Items
+* Quantity
+* Total
+
+* Date
+* Time
+* Status
+* Notes
+--#
+
+👤 33. CUSTOMER MANAGEMENT
+
+Show:
+* Name
+* Phone
+* Orders
+* Total spending
+* Reservations
+* Last order
+Generate customer records from local data.
+--#
+
+🍛 34. MENU MANAGEMENT
+
+Admin can:
+* Add food
+* Edit food
+* Delete food
+* Hide/show food
+* Change image
+* Change price
+* Change category
+* Change description
+* Ingredients
+* Spice level
+* Bestseller
+* Veg/Non-Veg
+* Availability
+Food images must display in admin preview.
+--#
+
+🗂️ 35. CATEGORY MANAGEMENT
+
+Admin can:
+
+* Add
+* Edit
+* Delete
+* Reorder
+--#
+
+🟢 36. AVAILABILITY
+
+Statuses:
+* Available
+* Sold Out
+* Temporarily Unavailable
+Customer website must update automatically from local data.
+--#
+
+⭐ 37. REVIEW MANAGEMENT
+
+Admin:
+* Approve
+* Hide
+* Delete
+* Feature
+--#
+
+🖼️ 38. GALLERY MANAGEMENT
+
+Admin:
+* Add
+* Delete
+* Reorder
+* Feature
+* Category
+--#
+
+👨‍🍳 39. CHEF MANAGEMENT
+
+Admin can edit:
+* Name
+* Image
+
+* Biography
+* Special
+* Philosophy
+--#
+
+📝 40. CONTENT MANAGEMENT
+
+Admin can update:
+* Hero
+* About
+* Restaurant story
+* Highlights
+* Chef
+* Contact
+* Footer
+--#
+
+⚙️ 41. SETTINGS
+
+Manage:
+* Restaurant name
+* Logo
+* Theme
+* Currency
+* Phone
+* WhatsApp
+* Email
+* Address
+* Social links
+* Opening hours
+* Animation intensity
+* Performance mode
+--#
+
+💾 42. NO-API LOCAL DATABASE
+
+Use:
+**IndexedDB** for main data.
+**LocalStorage** for preferences/cart/session.
+Stores:
+
+```text
+menu
+categories
+orders
+reservations
+customers
+reviews
+offers
+coupons
+gallery
+chef
+settings
+admin
+```
+Create reusable:
+```js
+createRecord()
+getRecord()
+getAllRecords()
+updateRecord()
+deleteRecord()
+clearStore()
+```
+--#
+
+💾 43. BACKUP & RESTORE
+
+Admin must have:
+**Export Backup**
+Export all local data to JSON.
+**Import Backup**
+Import JSON and validate it.
+**Reset Demo Data**
+Require confirmation before resetting.
+--#
+
+🌐 44. THREE.JS ENGINE
+
+Use Three.js only where it adds real visual value.
+Create reusable:
+* 3D Scene Engine
+* Particle Engine
+* Fog Engine
+* Parallax Engine
+* Card Tilt Engine
+* Scroll Animation Engine
+Avoid multiple unnecessary Three.js scenes.
+--#
+
+📱 45. RESPONSIVE DESIGN — CRITICAL
+
+Perfectly support:
+### Desktop
+1920 / 1440 / 1366 / 1280
+### Tablet
+1024 / 768
+### Mobile
+430 / 414 / 390 / 375 / 360
+Requirements:
+* No horizontal scrolling
+* No overlapping elements
+* No clipped content
+* No broken cards
+* No text overflow
+* No unusable buttons
+--#
+
+⚡ 46. PERFORMANCE
+
+Implement:
+* Lazy loading
+
+* Optimized images
+* WebP/AVIF where possible
+* Reduced 3D on mobile
+* Reduced particles
+* Reduced animations on low-end devices
+* Reduced-motion support
+* Fast initial loading
+Do not use huge image files.
+--#
+
+♿ 47. ACCESSIBILITY
+
+Include:
+* Keyboard navigation
+* Focus states
+* Alt text
+* ARIA labels
+* Good contrast
+* Form labels
+* Reduced motion
+--#
+
+🔘 48. EVERY BUTTON MUST WORK
+
+Test every button:
+* Navbar
+* Hero CTA
+* Menu
+* Search
+* Filters
+* Food details
+* Add to cart
+* Quantity
+* Remove
+* Clear cart
+* Checkout
+* WhatsApp
+* Reservation
+* Gallery
+* Lightbox
+* Admin login
+* Admin logout
+* CRUD
+
+* Backup
+* Restore
+* Settings
+* Mobile navigation
+No dead buttons.
+--#
+
+🔍 49. SEO
+
+Implement:
+* Title
+* Meta description
+* Open Graph
+* Twitter card
+* Semantic HTML
+* Restaurant schema
+* LocalBusiness schema
+* Canonical placeholder
+* robots.txt
+* sitemap.xml
+--#
+
+🧪 50. ERROR HANDLING
+
+Handle:
+* Form errors
+* Empty states
+* Loading states
+* Database errors
+* Invalid JSON
+* Broken images
+* Cart errors
+* Missing data
+Create reusable Toast:
+```text
+Success
+Error
+Warning
+Info
+```
+
+--#
+
+🚀 51. DEMO DATA
+
+Provide realistic demo data:
+* 20–30 menu items
+* All menu categories
+* Food images
+* 5+ reviews
+* 5+ offers
+* Gallery
+* Chef
+* Opening hours
+* Restaurant details
+Make the website look complete immediately.
+--#
+
+🖼️ 52. FOOD IMAGE QUALITY RULE
+
+Every food item must have a **unique and appropriate food image**.
+Images must match the food name.
+For example:
+Chicken Biryani → Chicken Biryani image
+Butter Chicken → Butter Chicken image
+Paneer Tikka → Paneer Tikka image
+Gulab Jamun → Gulab Jamun image
+Do NOT use the same generic image for every item.
+If local assets are available, reuse them.
+If placeholders are required, make them visually consistent and replaceable through Admin.
+--#
+
+🛠️ 53. CODE QUALITY
+
+Maintain:
+
+* Clean ES modules
+* Reusable components
+* No duplicate functions
+* No duplicate variables
+* No unused imports
+* No unnecessary packages
+* No console errors
+* No broken links
+* No dead buttons
+Avoid errors such as:
+```text
+Identifier has already been declared
+Cannot read properties of undefined
+Cannot set properties of null
+```
+--#
+
+🧪 54. FINAL QA
+
+Before finishing:
+### Customer Website
+Test:
+* Loading
+* 3D hero
+* Navbar
+* Menu
+* Images
+* Search
+* Filters
+* Food modal
+* Cart
+* Checkout
+* WhatsApp
+* Reservation
+* Gallery
+* Offers
+* Reviews
+* Contact
+* Footer
+### Admin
+
+Test:
+* Login
+* Dashboard
+* Orders
+* Reservations
+* Customers
+* Menu
+* Food images
+* Categories
+* Offers
+* Coupons
+* Reviews
+* Gallery
+* Chef
+* Content
+* Settings
+* Backup
+* Restore
+* Logout
+### Responsive
+Test:
+* Desktop
+* Tablet
+* Mobile
+Fix every layout issue.
+### Console
+Open browser console.
+Fix ALL JavaScript errors and warnings that are caused by the project.
+--#
+
+🔥 FINAL RESULT
+
+The finished project should feel like:
+**Luxury Indian Restaurant + Cinematic 3D + Premium Food Photography + Dynamic Menu
++ Online Ordering + Reservation + Admin Dashboard**
+It must be:
+
+**3D + Dynamic + Responsive + Fast + Functional + Premium**
+And most importantly:
+#
+
+💰 SAVE REPLIT CREDITS
+
+Inspect first.
+Reuse existing code.
+Change only necessary files.
+Do not regenerate the whole project unnecessarily.
+Do not install unnecessary packages.
+Do not create unnecessary APIs.
+Do not download unnecessarily large images.
+Build efficiently and incrementally.
+#
+
+🍽️ FINAL BRAND
+
+**ROUNAK INDIAN RESTAURANT**
+**A Modern Celebration of Authentic Indian Flavours**
+
+
