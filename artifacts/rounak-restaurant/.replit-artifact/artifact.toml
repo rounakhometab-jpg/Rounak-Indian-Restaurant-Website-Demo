@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Rounak Indian Restaurant"
+description = "A cinematic responsive restaurant website for Rounak Indian Restaurant, with a 3D-inspired dining experience, interactive menu, cart, reservations, gallery, and WhatsApp ordering."
+version = "1.0.0"
+id = "artifacts/rounak-restaurant"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23707
+
+[services.development]
+run = "pnpm --filter @workspace/rounak-restaurant run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/rounak-restaurant", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/rounak-restaurant/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23707"
+BASE_PATH = "/"
